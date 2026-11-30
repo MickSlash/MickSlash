@@ -32,6 +32,15 @@ engines. A **C++** network layer over ENet handles host-authoritative replicatio
 and host migration. CI builds the Windows and Linux targets, runs 797 protocol checks and publishes the
 [releases](https://github.com/MickSlash/amnesia-penumbra-online-coop/releases), ten so far.
 
+### [Supreme Commander map generator](https://github.com/MickSlash/SupremeCommanderMapsGenerator)
+
+Generates random maps for *Supreme Commander: Forged Alliance* and shares them in a live gallery. A **Flask** service
+runs the open-source Neroxis generator, packages each map for the game and stores it in PocketBase; the **Next.js**
+page shows new maps as soon as they are created. The 2026 version is hand-written; CI runs its tests and the
+front-end build.
+
+<a href="https://github.com/MickSlash/SupremeCommanderMapsGenerator"><img src="https://raw.githubusercontent.com/MickSlash/SupremeCommanderMapsGenerator/main/docs/media/gallery.jpg" alt="Gallery of generated maps" width="560"></a>
+
 ## What I do
 
 - Design and build REST APIs: authentication, rate limits, caching, versioned database migrations.
@@ -44,7 +53,7 @@ and host migration. CI builds the Windows and Linux targets, runs 797 protocol c
 
 | Area | Tools |
 |---|---|
-| Back end | Python, Django, Django REST Framework, Celery, Rust (axum, sqlx), Node.js |
+| Back end | Python, Django, Django REST Framework, Flask, Celery, Rust (axum, sqlx), Node.js |
 | Front end | TypeScript, React, Remix, Tailwind CSS |
 | Mobile | Expo, React Native |
 | Data | PostgreSQL, Redis |
